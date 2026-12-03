@@ -6,8 +6,6 @@
 /build/
 
 # Entorno local (nunca subir credenciales)
-.env
-.env.*
 !.env.example
 
 # Salidas de build / empaquetado
