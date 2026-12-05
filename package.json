@@ -7,9 +7,9 @@
   "type": "module",
   "main": "electron/main.cjs",
   "scripts": {
-    "dev": "react-router dev",
-    "build": "node scripts/check-env.mjs && react-router build",
-    "start": "node scripts/serve.mjs",
+    "dev": "node init && react-router dev",
+    "build": "node init && node scripts/check-env.mjs && react-router build",
+    "start": "node init && node scripts/serve.mjs",
     "typecheck": "react-router typegen && tsc",
     "electron:dev": "npm run build && electron .",
     "electron:build": "npm run build && electron-builder --win"
